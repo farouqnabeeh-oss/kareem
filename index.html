@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+
+        <script>
+        // استخدام النظام
+const notifications = new NotificationSystem();
+
+// إرسال إشعار
+const notificationEvent = new CustomEvent("showNotification", {
+    detail: {
+        message: "تم الحفظ بنجاح!",
+        type: "success",
+        duration: 5000
+    }
+});
+
+document.dispatchEvent(notificationEvent);
+    </script>
+    </body>
+</html>
